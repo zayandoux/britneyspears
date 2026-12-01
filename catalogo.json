@@ -845,7 +845,7 @@
       "genre": "Pop",
       "category": "compilation",
       "coverPath": "media/compilacoes/01%20My%20Prerogative/capa.jpg",
-      "animatedCoverPath": "media/compilacoes/01%20My%20Prerogative/video.mp4",
+      "animatedCoverPath": "",
       "backgroundPath": "media/compilacoes/01%20My%20Prerogative/fundo.png",
       "tracks": [
         {
