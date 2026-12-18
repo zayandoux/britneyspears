@@ -1694,7 +1694,7 @@
       "artist": "Britney Spears",
       "year": "2007",
       "duration": "04:01",
-      "description": "",
+      "description": "Em uma casa noturna envolta por luzes roxas, duas versões de Britney dividem o mesmo espaço: uma se diverte na plateia com as amigas, enquanto a outra domina o palco. Entre olhares, dança e uma atmosfera provocante, o clipe apresenta uma Britney mais ousada e misteriosa, marcando o início da era Blackout.",
       "videoPath": "https://huggingface.co/datasets/zayandoux/britney-clipes/resolve/main/Gimme%20More.mp4",
       "thumbnailPath": "media/imagens/gimme-more/gimme-more-miniatura.png",
       "backgroundPath": "media/imagens/gimme-more/gimme-more-fundo.png",
