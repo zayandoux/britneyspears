@@ -1683,10 +1683,23 @@
       "description": "Em um ambiente tranquilo e intimista, Britney aparece à espera de seu primeiro filho, vivendo momentos de reflexão sobre as mudanças que estão por vir. Filmado em preto e branco, o clipe acompanha seus gestos delicados e transforma a expectativa pela maternidade em uma declaração de amor, esperança e descoberta.",
       "videoPath": "https://huggingface.co/datasets/zayandoux/britney-clipes/resolve/main/Someday%20(%20I%20Will%20Understand%20).mp4",
       "thumbnailPath": "media/imagens/someday-i-will-understand-clip/someday-i-will-understand-miniatura.png",
-      "backgroundPath": "media/imagens/someday-i-will-understand-clip/someday-i-will-understand-fundo.png",
+      "backgroundPath": "media/imagens/someday-i-will-understand-clip/someday-fundo.png",
       "logoPath": "media/imagens/someday-i-will-understand-clip/Someday_I_Will_Understand.png",
       "subtitles": [],
       "albumCoverPath": "media/imagens/someday-i-will-understand-clip/chaotic.jpg"
+    },
+    {
+      "id": "gimme-more",
+      "title": "Gimme More",
+      "artist": "Britney Spears",
+      "year": "2007",
+      "duration": "",
+      "description": "",
+      "videoPath": "",
+      "thumbnailPath": "",
+      "backgroundPath": "",
+      "logoPath": "",
+      "subtitles": []
     }
   ],
   "shows": [
