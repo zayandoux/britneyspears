@@ -1645,6 +1645,20 @@
       "logoPath": "media/imagens/everytime-clip/Everytime.png",
       "subtitles": [],
       "albumCoverPath": "media/albuns/04%20In%20The%20Zone/capa.jfif"
+    },
+    {
+      "id": "my-prerrogative-clip",
+      "title": "My Prerrogative",
+      "artist": "Britney Spears",
+      "year": "2004",
+      "duration": "03:48",
+      "description": "Determinada a viver do seu jeito, Britney chega a uma festa extravagante em uma mansão, e faz uma entrada impossível de passar despercebida. Enquanto os convidados se divertem, ela se prepara para uma cerimônia ao lado de Kevin Federline. Entre cenas ousadas, olhares curiosos e muito glamour, o clipe acompanha Britney desafiando as expectativas e assumindo o controle das próprias escolhas.",
+      "videoPath": "https://huggingface.co/datasets/zayandoux/britney-clipes/resolve/main/My%20Prerrogative.mp4",
+      "thumbnailPath": "media/imagens/my-prerrogative-clip/my-prerrogative-miniatura.png",
+      "backgroundPath": "media/imagens/my-prerrogative-clip/my-prerrogative-fundo.png",
+      "logoPath": "media/imagens/my-prerrogative-clip/My_Prerogative.png",
+      "subtitles": [],
+      "albumCoverPath": "media/compilacoes/01%20My%20Prerogative/capa.jpg"
     }
   ],
   "shows": [
