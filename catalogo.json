@@ -1693,13 +1693,14 @@
       "title": "Gimme More",
       "artist": "Britney Spears",
       "year": "2007",
-      "duration": "",
+      "duration": "04:01",
       "description": "",
-      "videoPath": "",
-      "thumbnailPath": "",
-      "backgroundPath": "",
-      "logoPath": "",
-      "subtitles": []
+      "videoPath": "https://huggingface.co/datasets/zayandoux/britney-clipes/resolve/main/Gimme%20More.mp4",
+      "thumbnailPath": "media/imagens/gimme-more/gimme-more-miniatura.png",
+      "backgroundPath": "media/imagens/gimme-more/gimme-more-fundo.png",
+      "logoPath": "media/imagens/gimme-more/Gimme_More.png",
+      "subtitles": [],
+      "albumCoverPath": "media/albuns/05%20Blackout/capa.jpg"
     }
   ],
   "shows": [
