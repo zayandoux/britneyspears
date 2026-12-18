@@ -1659,6 +1659,20 @@
       "logoPath": "media/imagens/my-prerrogative-clip/My_Prerogative.png",
       "subtitles": [],
       "albumCoverPath": "media/compilacoes/01%20My%20Prerogative/capa.jpg"
+    },
+    {
+      "id": "do-somethin-clip",
+      "title": "Do Somethin'",
+      "artist": "Britney Spears",
+      "year": "2005",
+      "duration": "03:24",
+      "description": "Britney reúne as amigas para uma noite cheia de diversão e atitude. A bordo de um carro rosa que atravessa as nuvens, o grupo segue para uma festa, onde Britney toma conta da pista com uma coreografia marcante. Entre figurinos ousados, muito brilho e um toque de fantasia, o clipe celebra a liberdade de fazer o que quiser e aproveitar o momento.",
+      "videoPath": "https://huggingface.co/datasets/zayandoux/britney-clipes/resolve/main/Do%20Somethin'.mp4",
+      "thumbnailPath": "media/imagens/do-somethin-clip/do-somethin-miniatura.png",
+      "backgroundPath": "media/imagens/do-somethin-clip/do-somethin-fundo.png",
+      "logoPath": "media/imagens/do-somethin-clip/Do_Somethin.png",
+      "subtitles": [],
+      "albumCoverPath": "media/compilacoes/01%20My%20Prerogative/capa.jpg"
     }
   ],
   "shows": [
